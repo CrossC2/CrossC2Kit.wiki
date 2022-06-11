@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="CrossC2 Logo" src="media/16292585578533/CrossC2_logo.png" height="30%" width="30%">
+  <img alt="CrossC2 Logo" src="https://raw.githubusercontent.com/gloxec/CrossC2/cs4.1/media/16292585578533/CrossC2_logo.png" height="30%" width="30%">
 </p>
 
 `CobaltStrike's cross-platform C2 expansion framework`
