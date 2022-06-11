@@ -3,12 +3,12 @@
 - **`cc2FilesColor.cna`** - Color Coded Files Listing for CrossC2. Based on the original `FilesColor.cn` by [@mgeeky](https://github.com/mgeeky/cobalt-arsenal/blob/master/FilesColor.cna) this script colorizes file listing outputs based on file type and extension.
 
   Use the `ls` command to display:
-![](media/16295280892271/16295285029337.jpg)
+![](https://github.com/CrossC2/CrossC2Kit/blob/main/media/16295280892271/16295285029337.jpg)
 
 - **`cc2ProcessColor.cna`** - Color Coded Process Listing for CrossC2. Based on the original `ProcessColor.cna` by [@r3dQu1nn](https://github.com/harleyQu1nn/AggressorScripts/blob/master/ProcessColor.cna).Takes the `ps` output in CS and color codes all AV processes, explorer process, browsers processes, and current process running.If the process can dump the password, it will display `(dump password)` to prompt.
 
   Use the `ps` command to display:
-![](media/16295280892271/16295284817531.jpg)
+![](https://github.com/CrossC2/CrossC2Kit/blob/main/media/16295280892271/16295284817531.jpg)
 
 ## CrossC2kit
 
