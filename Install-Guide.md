@@ -1,0 +1,1 @@
+Download the **CrossC2kit.zip** on the Release page, and then load `CrossC2Kit_Loader.cna` in the local **CobaltStrike** client 
