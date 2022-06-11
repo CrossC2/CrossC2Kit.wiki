@@ -1306,7 +1306,7 @@ $2 - the note content
 bnote($1, "foo")
 ```
 
-## 命令 list_uploadingFile 
+## command list_uploadingFile 
 
 显示正在上传的文件
 
