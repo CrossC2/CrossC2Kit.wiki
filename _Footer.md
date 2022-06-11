@@ -1,0 +1,1 @@
+[Installation](https://github.com/CrossC2/CrossC2Kit/wiki/Install-Guide) - [Pull request](https://github.com/CrossC2/CrossC2Kit/wiki/Pull-Request) - [Change Log](https://github.com/CrossC2/CrossC2Kit/wiki/Change-Log) - [API Reference](https://github.com/CrossC2/CrossC2Kit/wiki/API-Reference)
